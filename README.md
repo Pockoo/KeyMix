@@ -1,7 +1,3 @@
-<div align="center">
-
-<img src="res/brand.png" width="96" alt="KeyMix">
-
 # KeyMix
 
 **让每一次敲击都有声有色**
