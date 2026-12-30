@@ -16,7 +16,7 @@ Windows 键盘音效与打字特效工具 · 绿色便携 · 原生 Win32
 
 </div>
 
-<div align="center"><img src="docs/screenshot.png" width="760" alt="KeyMix 主界面"></div>
+<div align="center"><img src="img/AeroSnap001.png" width="760" alt="KeyMix 主界面"></div>
 
 ## 功能
 
