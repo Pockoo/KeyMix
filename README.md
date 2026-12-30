@@ -53,3 +53,7 @@ Windows 键盘音效与打字特效工具 · 绿色便携 · 原生 Win32
 ## 支持作者
 
 简约、绿色、免费、无广告。如果 KeyMix 帮到了你，欢迎点个 Star，或在程序的「关于程序」页请作者喝杯咖啡。
+
+![捐助](img/AeroSnap002.png)
+
+<div align="center"><sub>Made with ❤️ by <a href="https://github.com/Pockoo">PocKoo</a></sub></div>
