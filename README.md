@@ -12,7 +12,7 @@ Windows 键盘音效与打字特效工具 · 绿色便携 · 原生 Win32
 ![Platform](https://img.shields.io/badge/Windows-10%20x64-0078D6)
 ![C++](https://img.shields.io/badge/C%2B%2B-17-00599C)
 
-[下载程序](https://github.com/Pockoo/KeyMix/releases/latest) · [反馈建议](https://github.com/Pockoo/KeyMix/issues) · [打赏支持列表](https://github.com/Pockoo/Donate)
+[下载程序](https://github.com/Pockoo/KeyMix/releases/latest) · [反馈建议](https://github.com/Pockoo/KeyMix/issues) · [打赏列表](https://github.com/Pockoo/Donate)
 
 </div>
 
