@@ -16,7 +16,7 @@ Windows 键盘音效与打字特效工具 · 绿色便携 · 原生 Win32
 
 <div align="center"><img src="img/AeroSnap001.png" width="760" alt="KeyMix 主界面"></div>
 
-## 功能
+## 功能特色
 
 | 功能 | 说明 |
 |:---|:---|
@@ -28,7 +28,7 @@ Windows 键盘音效与打字特效工具 · 绿色便携 · 原生 Win32
 | **语音朗读** | 朗读刚输入的文字，或无障碍模式下即时读出键名 |
 | **应用范围** | 排除名单 / 仅限名单，按程序控制发声 |
 
-## 使用
+## 下载使用
 
 1. 从 [Releases](https://github.com/Pockoo/KeyMix/releases/latest) 下载并解压到任意目录。
 2. 运行 `KeyMix.exe`。
